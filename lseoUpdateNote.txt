@@ -1,6 +1,7 @@
-> Fixed selecting Reel file
-> Fixed creating page
-> Improved adding story link
+> OpenVPN: select random/sequence
+> Added open in Browser (Account Manager)
+> Fixed reel posting, select file
+> Fixed add audio, move music sticker
 > Fixed known issues
 
 FB is updating its new UI, some unknown issue might randomly occur
