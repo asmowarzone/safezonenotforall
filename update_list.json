@@ -1,5 +1,9 @@
 {
     "Pro": {
+        "1.6.36": [
+            "https://github.com/bobdevteam/bobprime/releases/download/V1.6.36/V1.6.36.rar",
+            "19aUCH66bcglniBXrTUD-v8ejAfX9evK_"
+        ],
         "1.6.35": [
             "https://github.com/bobdevteam/bobprime/releases/download/V1.6.35/V1.6.35.rar",
             "1Bqyzm7ZZ5rDFRuuG_U0xBNbhCD97w5Ov"
@@ -23,30 +27,6 @@
         "1.6.30": [
             "https://github.com/bobdevteam/bobprime/releases/download/V1.6.30/V1.6.30.rar",
             "1-XNmoDxc42KqbmNIIdmQe8kAg-gOVWC7"
-        ],
-        "1.6.29": [
-            "https://github.com/bobdevteam/bobprime/releases/download/V1.6.29/V1.6.29.rar",
-            "1CKv0VSvOClBL7c8X_sLvhO1qlSvWVMLT"
-        ],
-        "1.6.28": [
-            "https://github.com/bobdevteam/bobprime/releases/download/V1.6.28/V1.6.28A.rar",
-            "1DoEDzzAEO_JMtTxyPVc_tL3MLGby5RB8"
-        ],
-        "1.6.27": [
-            "https://github.com/bobdevteam/bobprime/releases/download/V1.6.27/V1.6.27.rar",
-            "1vT0jPhfV6XwYEveF7i32u4YAamwiAd4y"
-        ],
-        "1.6.25": [
-            "https://github.com/bobdevteam/bobprime/releases/download/V1.6.25/V1.6.25.rar",
-            "1I14ONgJ2tGibeSZqdmEz3-m-fHCMx9vC"
-        ],
-        "1.6.24": [
-            "https://github.com/bobdevteam/bobprime/releases/download/V1.6.24/V1.6.24.rar",
-            "10YK9BVEOjBNgCpLw9Meg_u9vMAAbCou7"
-        ],
-        "1.6.23": [
-            "https://github.com/bobdevteam/bobprime/releases/download/V1.6.23/V1.6.23.rar",
-            "1RgFXT0FEsrFbkmr5jV13ZC37gl1gk17i"
         ]
     },
     "news_code": "snapkee006",
