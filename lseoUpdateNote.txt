@@ -1,7 +1,5 @@
-> Fixed VPN connection at login
+> Fixed Reel process failure
 > Fixed Reel post new UI
-> Fixed add audio adjust volume
-> Fixed check Dashboard data
 > Fixed known issues
 
 FB is updating its new UI, some unknown issue might randomly occur
