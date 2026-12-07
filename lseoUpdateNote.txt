@@ -1,5 +1,5 @@
-> Fixed Reel process failure
-> Fixed Reel post new UI
+> Fixed schedule post (set time)
+> Fixed install XAPK during Active
 > Fixed known issues
 
 FB is updating its new UI, some unknown issue might randomly occur
