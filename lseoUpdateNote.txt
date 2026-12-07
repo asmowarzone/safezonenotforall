@@ -1,5 +1,6 @@
 > Fixed schedule post (set time)
 > Fixed install XAPK during Active
+> Fixed add contact (New UI)
 > Fixed known issues
 
 FB is updating its new UI, some unknown issue might randomly occur

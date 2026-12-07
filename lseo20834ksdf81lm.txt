@@ -1,6 +1,6 @@
 {
   "Pro":{
-    "1.6.37": "1WQylALfKH97FQWqvBU9abHqJ7hga0QjF"
+    "1.6.39": "1UM42UdomCa6ZhhN0BTrWzcVxSx6HYauW"
       },
   "news_code": "snapkee001",
   "news_link": "https://www.bobdevteam.com/snapkee"
