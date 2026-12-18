@@ -154,9 +154,9 @@
         "version": "A",
         "download_id": "",
         "download_id_list": [
-            "https://github.com/bobdevteam/bobprime/releases/download/apk1.0.0/OpenVPN_0.7.69.xapk"
+            "https://github.com/bobdevteam/bobprime/releases/download/apk1.0.0/OpenVPN_0.7.6.9-x86_64.apk"
         ],
-        "filepath": "utilities/apk/OpenVPN.xapk",
+        "filepath": "utilities/apk/OpenVPN.apk",
         "rarpath": ""
     },
     {
@@ -164,7 +164,7 @@
         "version": "A",
         "download_id": "",
         "download_id_list": [
-            "https://github.com/bobdevteam/bobprime/releases/download/apk1.0.0/Surfboard_2.25.3.apk"
+            "https://github.com/bobdevteam/bobprime/releases/download/apk1.0.0/Surfboard_2.32.4-x86_64.apk"
         ],
         "filepath": "utilities/apk/Surfboard.apk",
         "rarpath": ""
@@ -174,7 +174,7 @@
         "version": "A",
         "download_id": "",
         "download_id_list": [
-            "https://github.com/asmowarzone/safezonenotforall/releases/download/a1.0/Facebook_566.0.0.48.73_APKPure.apk"
+            "https://github.com/bobdevteam/bobprime/releases/download/apk1.0.0/Facebook_590.1.0.55.111_x86_64.xapk"
         ],
         "filepath": "utilities/apk/user/facebook.apk",
         "rarpath": ""
@@ -187,6 +187,16 @@
             "https://github.com/asmowarzone/safezonenotforall/releases/download/a1.0/Instagram_Lite_518.0.0.8.104_APKPure.apk"
         ],
         "filepath": "utilities/apk/user/instagram.apk",
+        "rarpath": ""
+    },
+    {
+        "name": "CURL",
+        "version": "A",
+        "download_id": "",
+        "download_id_list": [
+            "https://github.com/bobdevteam/bobprime/releases/download/apk1.0.0/curl_8.24.0-x86_64"
+        ],
+        "filepath": "utilities/tools/android/curl-x86_64",
         "rarpath": ""
     },
     {
