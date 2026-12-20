@@ -1,5 +1,7 @@
-> Fixed Facebook not open (Facebook update)
-> Fixed Failed connecting to device
+> Fixed post AI label
+> Fixed Check dashboard
+> Fixed Save audio in Auto post
+> Performance and speed
 > Fixed known issues
 
 FB is updating its new UI, some unknown issue might randomly occur
