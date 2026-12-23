@@ -1,6 +1,5 @@
-> Fixed post AI label
+> Support MuMuPlayer (12/15)
 > Fixed Check dashboard
-> Fixed Save audio in Auto post
 > Performance and speed
 > Fixed known issues
 
