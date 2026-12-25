@@ -1,6 +1,5 @@
-> Support MuMuPlayer (12/15)
-> Fixed Check dashboard
-> Performance and speed
+> Fixed MuMuPlayer start
+> Fixed arrange Emulator
 > Fixed known issues
 
 FB is updating its new UI, some unknown issue might randomly occur
